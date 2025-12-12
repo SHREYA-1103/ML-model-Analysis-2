@@ -1,0 +1,24 @@
+Column Name,Description,Non-Null Count,Data Type
+age,Age,38984,int64
+height(cm),Height_in_Centimeters,38984,int64
+weight(kg),Weight_in_Kilograms,38984,int64
+waist(cm),Waist_Circumference_in_Centimeters,38984,float64
+eyesight(left),Left_Eye_Vision,38984,float64
+eyesight(right),Right_Eye_Vision,38984,float64
+hearing(left),Left_Ear_Hearing,38984,int64
+hearing(right),Right_Ear_Hearing,38984,int64
+systolic,Systolic_Blood_Pressure,38984,int64
+relaxation,Diastolic_Blood_Pressure,38984,int64
+fasting blood sugar,Fasting_Blood_Sugar_Level,38984,int64
+Cholesterol,Total_Cholesterol,38984,int64
+triglyceride,Triglyceride_Level,38984,int64
+HDL,High_Density_Lipoprotein,38984,int64
+LDL,Low_Density_Lipoprotein,38984,int64
+hemoglobin,Hemoglobin_Level,38984,float64
+Urine protein,Urine_Protein_Level,38984,int64
+serum creatinine,Serum_Creatinine_Level,38984,float64
+AST,Aspartate_Aminotransferase,38984,int64
+ALT,Alanine_Aminotransferase,38984,int64
+Gtp,Gamma_Glutamyl_Transferase,38984,int64
+dental caries,Dental_Caries_Presence,38984,int64
+smoking,Smoking_Status,38984,int64

@@ -1,0 +1,30 @@
+,Missing Count
+age,0
+height(cm),0
+weight(kg),0
+waist(cm),0
+eyesight(left),0
+eyesight(right),0
+hearing(left),0
+hearing(right),0
+systolic,0
+relaxation,0
+fasting blood sugar,0
+Cholesterol,0
+triglyceride,0
+HDL,0
+LDL,0
+hemoglobin,0
+Urine protein,0
+serum creatinine,0
+AST,0
+ALT,0
+Gtp,0
+dental caries,0
+smoking,0
+BMI,0
+Waist_Height_Ratio,0
+Chol_HDL_Ratio,0
+LDL_HDL_Ratio,0
+Trig_HDL_Ratio,0
+Atherogenic_Index,0

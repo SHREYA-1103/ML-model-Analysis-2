@@ -1,0 +1,19 @@
+int64,float64
+age,waist(cm)
+height(cm),eyesight(left)
+weight(kg),eyesight(right)
+hearing(left),hemoglobin
+hearing(right),serum creatinine
+systolic,-
+relaxation,-
+fasting blood sugar,-
+Cholesterol,-
+triglyceride,-
+HDL,-
+LDL,-
+Urine protein,-
+AST,-
+ALT,-
+Gtp,-
+dental caries,-
+smoking,-
